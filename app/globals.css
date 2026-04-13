@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FitFuel tokens: primary #BFB7E2, secondary #173F65 */
+@layer base {
+  :root {
+    --background: 252 40% 99%;
+    --foreground: 207 63% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 207 63% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 207 63% 18%;
+
+    --primary: 251 42% 80%;
+    --primary-foreground: 207 63% 24%;
+
+    --secondary: 207 63% 24%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 251 30% 96%;
+    --muted-foreground: 207 20% 40%;
+
+    --accent: 251 42% 88%;
+    --accent-foreground: 207 63% 24%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 251 25% 90%;
+    --input: 251 25% 90%;
+    --ring: 251 42% 70%;
+
+    --radius: 0.75rem;
+
+    --fit-deep: #173f65;
+    --fit-lilac: #bfb7e2;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased font-sans;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/login/page": "/login",
+  "/meal-plan/page": "/meal-plan",
+  "/journal/page": "/journal",
+  "/profile-setup/page": "/profile-setup",
+  "/profile/page": "/profile",
+  "/page": "/",
+  "/signup/page": "/signup",
+  "/training/page": "/training",
+  "/dashboard/page": "/dashboard"
+}
